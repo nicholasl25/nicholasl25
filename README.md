@@ -10,23 +10,31 @@
 <p align="left">
 I’m from Staten Island, and I’m finishing my Master of Engineering in Computer Science at <strong>Cornell University</strong> after a BS with a minor in Mathematics.
 I recently finished an SDE co-op at Amazon.
+</p>
+<p align="left">
 I’m fascinated by the way abstract math and data-driven models can be turned into tools that solve practical problems.
 I kept taking physics alongside the CS degree, and a lot of what I build on my own is a simulation I can actually click around in.
 </p>
-
-<p align="left">
-When I’m not coding or working through proofs, you’ll usually find me on the golf course, on a basketball court, or in the gym.
-I also play poker, read philosophy, and have a bulldog named Vito.
-I started coding in 2018. I mostly use Python and Java, and I still have a soft spot for OCaml.
-</p>
+<ul>
+<li>Golf, basketball, and the gym</li>
+<li>Poker, philosophy, and a bulldog named Vito</li>
+<li>Coding since 2018. Mostly Python and Java, with a soft spot for OCaml</li>
+</ul>
 
 <h2 align="left">Projects</h2>
 
 <h3 align="left"><a href="https://github.com/nicholasl25/PhysicsSandbox">PhysicsSandbox</a></h3>
 <p align="left">
-I started this as a Java gravity sim: N-body motion, collisions, planet merging, and textured bodies you can drop in with your own mass, radius, and velocity.
-It now also has a browser 3D version, a Schwarzschild black hole sim that traces light rays so you can see lensing and the event horizon, and a 2D optimizer playground for comparing methods like gradient descent and Adam on the same loss surface.
-I built it to keep physics and computer science in the same interactive place.
+I started this as a Java gravity sim, and it grew into a few interactive physics tools.
+I built it to keep physics and computer science in the same place.
+</p>
+<ul>
+<li>N-body motion, collisions, planet merging, and textured bodies you can drop in with your own mass, radius, and velocity</li>
+<li>A browser 3D version</li>
+<li>A Schwarzschild black hole sim that traces light rays, so you can see lensing and the event horizon</li>
+<li>A 2D optimizer playground for comparing methods like gradient descent and Adam on the same loss surface</li>
+</ul>
+<p align="left">
 <a href="https://nicholasl25.github.io/PhysicsSandbox/">Open the sims</a> ·
 <a href="https://nicholasl25.github.io/PhysicsSandbox/gravity3d/gravity3d.html">3D gravity</a> ·
 <a href="https://nicholasl25.github.io/PhysicsSandbox/optimizers/">Optimizers</a> ·
@@ -41,18 +49,25 @@ I built it to keep physics and computer science in the same interactive place.
 <h3 align="left"><a href="https://github.com/CS4782-DoRA-Reimplementation/DoRA-Reimplementation">DoRA Reimplementation</a></h3>
 <p align="left">
 A from-scratch PyTorch reimplementation of DoRA and LoRA on a frozen Phi-2 model.
-I trained the adapters myself and checked them on eight commonsense reasoning datasets against the original paper’s reported baselines.
-<a href="https://github.com/CS4782-DoRA-Reimplementation/DoRA-Reimplementation">GitHub</a>
 </p>
+<ul>
+<li>I trained the adapters myself</li>
+<li>Checked them on eight commonsense reasoning datasets against the original paper’s reported baselines</li>
+</ul>
 <p align="left">
   <img src="https://raw.githubusercontent.com/CS4782-DoRA-Reimplementation/DoRA-Reimplementation/main/results/Test_Accuracies.png" alt="Average accuracy of paper LoRA, paper DoRA, and our DoRA" width="560"/>
 </p>
 
 <h3 align="left"><a href="https://countries-com.com">Countries.CoM</a></h3>
 <p align="left">
-A daily map game. You get a country, state, or continent and click where you think its population center of mass is, the point where people actually balance out.
-Closer clicks score higher. After each guess a heat map shows where people live. There are five new rounds each day, plus Random and a Catalog.
-<a href="https://countries-com.com">Play</a> ·
+A daily map game about where people actually live.
+</p>
+<ul>
+<li>You get a country, state, or continent and click where you think its population center of mass is</li>
+<li>Closer clicks score higher. After each guess a heat map shows where people live</li>
+<li>Five new rounds each day, plus Random and a Catalog</li>
+</ul>
+<p align="left">
 <a href="https://countries-com.com/catalog">Catalog</a> ·
 <a href="https://github.com/nicholasl25/countries-com">GitHub</a>
 </p>
@@ -64,35 +79,40 @@ Closer clicks score higher. After each guess a heat map shows where people live.
 
 <h3 align="left"><a href="https://eudai.app">Eudai</a></h3>
 <p align="left">
-An app I’m building to help people spend less time stuck on their phones.
-Focus sessions block distracting apps, and a friend can keep you accountable. Coming soon to the App Store.
-<a href="https://eudai.app">eudai.app</a>
+An app I’m building to help people spend less time stuck on their phones. Coming soon to the App Store.
 </p>
+<ul>
+<li>Focus sessions block distracting apps</li>
+<li>A friend can keep you accountable</li>
+</ul>
 <p align="left">
   <a href="https://eudai.app">
-    <img src="https://eudai.app/assets/logo.png" alt="Eudai logo" width="120"/>
+    <img src="https://raw.githubusercontent.com/nicholasl25/nicholasl25/main/assets/eudai-logo.png" alt="Eudai logo, white mark on a black background" width="120"/>
   </a>
 </p>
 
 <h3 align="left"><a href="https://github.com/nicholasl25/PAARM-Public">PAARM</a></h3>
 <p align="left">
 Port Authority Automatic Report Maker. A Flask app I built during my forecasting internship so airport and airline passenger reports could be generated on demand.
-You pick backtest or extrapolation, choose the ensemble, and export tables, model settings, and plots from one settings page.
-<a href="https://github.com/nicholasl25/PAARM-Public">GitHub</a>
 </p>
+<ul>
+<li>Pick backtest or extrapolation</li>
+<li>Choose the ensemble</li>
+<li>Export tables, model settings, and plots from one settings page</li>
+</ul>
 <p align="left">
   <img src="https://raw.githubusercontent.com/nicholasl25/nicholasl25/main/assets/paarm-settings.png" alt="PAARM report settings page" width="640"/>
 </p>
 
 <h2 align="left">Fun Facts</h2>
-<p align="left">
-<strong>Started coding:</strong> 2018<br>
-<strong>Favorite Language:</strong> Python<br>
-<strong>Love/Hate Relationship:</strong> C++<br>
-<strong>Most Underrated Language:</strong> OCaml<br>
-<strong>Career goal:</strong> Bridge computer science and advanced mathematics as powerful tools to understand/simulate complex systems to create solutions that matter<br>
-<strong>Fun fact:</strong> Charles Darwin and Steve Irwin both kept the same Galápagos tortoise. Her name was Harriet.
-</p>
+<ul>
+<li><strong>Started coding:</strong> 2018</li>
+<li><strong>Favorite Language:</strong> Python</li>
+<li><strong>Love/Hate Relationship:</strong> C++</li>
+<li><strong>Most Underrated Language:</strong> OCaml</li>
+<li><strong>Career goal:</strong> Bridge computer science and advanced mathematics as powerful tools to understand/simulate complex systems to create solutions that matter</li>
+<li><strong>Fun fact:</strong> Charles Darwin and Steve Irwin both kept the same Galápagos tortoise. Her name was Harriet.</li>
+</ul>
 
 <h2 align="left">I Code With</h2>
 <p align="left">
@@ -119,4 +139,3 @@ Feel free to explore my work and reach out if something sparks your interest.
 <p align="left">
   <img src="https://raw.githubusercontent.com/nicholasl25/PersonalWebsite/output/github-snake.svg" alt="Snake eating nicholasl25’s GitHub contribution graph" />
 </p>
-
