@@ -71,7 +71,7 @@ A daily map game about where people actually live.
 </p>
 <p align="left">
   <a href="https://countries-com.com/catalog/italy">
-    <img src="https://raw.githubusercontent.com/nicholasl25/nicholasl25/main/countries-italy.png" alt="Countries.CoM catalog heat map of Italy’s population" width="640"/>
+    <img src="https://raw.githubusercontent.com/nicholasl25/nicholasl25/main/assets/countries-italy.png" alt="Countries.CoM catalog heat map of Italy’s population" width="640"/>
   </a>
 </p>
 
@@ -85,7 +85,7 @@ An app I’m building to help people spend less time stuck on their phones. Comi
 </ul>
 <p align="left">
   <a href="https://eudai.app">
-    <img src="https://raw.githubusercontent.com/nicholasl25/nicholasl25/main/eudai-logo.png" alt="Eudai logo, white mark on a black background" width="120"/>
+    <img src="https://raw.githubusercontent.com/nicholasl25/nicholasl25/main/assets/eudai-logo.png" alt="Eudai logo, white mark on a black background" width="120"/>
   </a>
 </p>
 
@@ -99,7 +99,7 @@ Port Authority Automatic Report Maker. A Flask app I built during my forecasting
 <li>Export tables, model settings, and plots from one settings page</li>
 </ul>
 <p align="left">
-  <img src="https://raw.githubusercontent.com/nicholasl25/nicholasl25/main/paarm-settings.png" alt="PAARM report settings page" width="640"/>
+  <img src="https://raw.githubusercontent.com/nicholasl25/nicholasl25/main/assets/paarm-settings.png" alt="PAARM report settings page" width="640"/>
 </p>
 
 <h2 align="left">Fun Facts</h2>
