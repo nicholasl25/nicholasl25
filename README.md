@@ -10,16 +10,14 @@
 <p align="left">
 I’m from Staten Island, and I’m finishing my Master of Engineering in Computer Science at <strong>Cornell University</strong> after a BS with a minor in Mathematics.
 I recently finished an SDE co-op at Amazon.
-</p>
-<p align="left">
 I’m fascinated by the way abstract math and data-driven models can be turned into tools that solve practical problems.
 I kept taking physics alongside the CS degree, and a lot of what I build on my own is a simulation I can actually click around in.
 </p>
-<ul>
-<li>Golf, basketball, and the gym</li>
-<li>Poker, philosophy, and a bulldog named Vito</li>
-<li>Coding since 2018. Mostly Python and Java, with a soft spot for OCaml</li>
-</ul>
+<p align="left">
+When I’m not coding or working through proofs, you’ll usually find me on the golf course, on a basketball court, or in the gym.
+I also play poker, read philosophy, and have a bulldog named Vito.
+I started coding in 2018. I mostly use Python and Java, and I still have a soft spot for OCaml.
+</p>
 
 <h2 align="left">Projects</h2>
 
