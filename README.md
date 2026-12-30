@@ -54,7 +54,6 @@ A daily map game. You get a country, state, or continent and click where you thi
 Closer clicks score higher. After each guess a heat map shows where people live. There are five new rounds each day, plus Random and a Catalog.
 <a href="https://countries-com.com">Play</a> ·
 <a href="https://countries-com.com/catalog">Catalog</a> ·
-<a href="https://countries-com.com/catalog/italy">Italy</a> ·
 <a href="https://github.com/nicholasl25/countries-com">GitHub</a>
 </p>
 <p align="left">
